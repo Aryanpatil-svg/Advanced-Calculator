@@ -1,6 +1,6 @@
 from tkinter import *
 
-# ---------------- Functions ---------------- #
+
 
 def click(value):
     current = entry.get()
@@ -28,7 +28,6 @@ def calculate():
 def clear_history():
     history.delete(0, END)
 
-# ---------------- Window ---------------- #
 
 root = Tk()
 root.title("Advanced Calculator")
@@ -36,7 +35,7 @@ root.geometry("700x550")
 root.configure(bg="#1E1E2F")
 root.resizable(False, False)
 
-# ---------------- Entry ---------------- #
+
 
 entry = Entry(
     root,
@@ -50,7 +49,6 @@ entry = Entry(
 
 entry.grid(row=0,column=0,columnspan=4,padx=10,pady=10,ipadx=8,ipady=15,sticky="nsew")
 
-# ---------------- Buttons ---------------- #
 
 buttons = [
     "7","8","9","/",
@@ -99,7 +97,6 @@ for button in buttons:
         col = 0
         row += 1
 
-# ---------------- History ---------------- #
 
 Label(
     root,
@@ -129,7 +126,7 @@ Button(
     command=clear_history
 ).grid(row=5,column=4,pady=10)
 
-# ---------------- Grid ---------------- #
+
 
 for i in range(6):
     root.grid_rowconfigure(i, weight=1)
